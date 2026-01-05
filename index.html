@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UX Research - Loading Animations</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="main-container">
+        <header>
+            <h1>UX Research: Loading Experiences</h1>
+            <p>Participant ID: <span id="display-pid">Loading...</span></p>
+        </header>
+
+        <div id="controls">
+            <h2>Select an animation to test:</h2>
+            <button onclick="startTest('spinner')" id="btn-spinner">1. Test Spinner</button>
+            <button onclick="startTest('skeleton')" id="btn-skeleton">2. Test Skeleton Screen</button>
+            <button onclick="startTest('progress')" id="btn-progress">3. Test Progress Bar</button>
+        </div>
+
+        <div id="test-area" class="hidden">
+            <h3 id="condition-name">Loading...</h3>
+            
+            <div id="spinner-test" class="loader-box hidden">
+                <div class="spinner"></div>
+            </div>
+
+            <div id="skeleton-test" class="loader-box hidden">
+                <div class="skeleton-card"></div>
+                <div class="skeleton-line"></div>
+                <div class="skeleton-line short"></div>
+            </div>
+
+            <div id="progress-test" class="loader-box hidden">
+                <div class="progress-container">
+                    <div id="myBar"></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="survey-container" class="hidden">
+            <iframe id="survey-iframe" src="" width="100%" height="800" frameborder="0" marginheight="0" marginwidth="0">Loading survey...</iframe>
+            <button onclick="goBack()" class="home-btn">Return to Home</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
